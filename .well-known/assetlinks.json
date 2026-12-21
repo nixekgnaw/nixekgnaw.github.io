@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nixekgnaw.greedysnake",
+      "sha256_cert_fingerprints": [
+        "11:B5:C6:C2:7C:85:CB:30:39:BD:D7:3B:62:96:5C:DF:85:30:8B:6C:20:52:78:0E:7F:F0:3E:11:35:BF:90:8D",
+        "80:2B:01:DB:86:2D:BC:A1:F7:84:42:39:84:F7:72:97:D1:A9:7D:01:85:51:40:93:05:54:C4:36:A5:79:9E:EA"
+      ]
+    }
+  }
+]
